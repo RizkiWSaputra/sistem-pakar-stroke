@@ -1,0 +1,20 @@
+DEMO SKRIPSI • SISTEM PAKAR SKRINING AWAL STROKE
+
+1. Ekstrak seluruh ZIP ke folder baru, misalnya C:\UjiStroke.
+2. Di Windows dengan PHP 8.2+ (misalnya Laragon), klik dua kali Mulai Uji.cmd.
+   Pastikan ekstensi PHP PDO SQLite, mbstring dan OpenSSL aktif.
+3. Biarkan jendela terbuka. Salin email dan kata sandi peran yang ingin diuji.
+4. Buka http://127.0.0.1:8017/login di laptop yang sama.
+
+Pengguna Uji
+Pilih Konsultasi. Untuk G01 pilih Cukup Yakin, biarkan 11 gejala lain pada
+Tidak, lalu klik Proses Konsultasi. Hasil contoh adalah 48%. Periksa Riwayat.
+
+Admin Uji
+Keluar dari akun pengguna lalu masuk sebagai admin. Periksa aturan R99 dan
+bobot 0,8. Lihat konsultasi yang baru dibuat melalui menu data konsultasi.
+
+Paket membuat kredensial dan database SQLite di laptop Anda pada peluncuran
+pertama. Gunakan data fiktif. Perubahan tersimpan saat aplikasi ditutup.
+Untuk menghentikan demo, tekan Ctrl+C di jendela aplikasi.
+Untuk mengulang dari awal, ekstrak ZIP ke folder baru.
