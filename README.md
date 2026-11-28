@@ -2,7 +2,7 @@
 
 Aplikasi web skripsi ini memperlihatkan bagaimana sistem pakar menelusuri jawaban pengguna tentang 12 gejala menggunakan *Forward Chaining*, lalu menghitung tingkat dukungan aturan dengan *Certainty Factor* (CF). Pengguna dapat melihat alasan di balik hasil dan membuka kembali riwayat konsultasinya. Admin dapat memeriksa konsultasi serta mengelola gejala, kesimpulan, aturan, dan bobotnya.
 
-**[Unduh demo(ZIP)](https://raw.githubusercontent.com/RizkiWSaputra/sistem-pakar-stroke/main/docs/demo/Paket-Demo-Stroke-v1.0.zip)** · **[Lihat video demo dengan teks penjelas (MP4)](docs/demo/demo-sistem-pakar-stroke.mp4)** · [Unduh video](https://raw.githubusercontent.com/RizkiWSaputra/sistem-pakar-stroke/main/docs/demo/demo-sistem-pakar-stroke.mp4)
+**[Unduh demo (ZIP)](https://raw.githubusercontent.com/RizkiWSaputra/sistem-pakar-stroke/main/docs/demo/Paket-Demo-Stroke-v1.0.zip)** · **[Lihat video demo dengan teks penjelas (MP4)](docs/demo/demo-sistem-pakar-stroke.mp4)** · [Unduh video](https://raw.githubusercontent.com/RizkiWSaputra/sistem-pakar-stroke/main/docs/demo/demo-sistem-pakar-stroke.mp4)
 
 ![Dashboard pengguna dengan akses ke konsultasi dan riwayat](docs/demo/dashboard-pengguna.png)
 
@@ -10,7 +10,7 @@ Aplikasi web skripsi ini memperlihatkan bagaimana sistem pakar menelusuri jawaba
 
 Siapkan Windows dengan **PHP CLI 8.2 atau lebih baru** dan ekstensi Laravel yang biasa tersedia di Laragon, termasuk **PDO SQLite**, **mbstring**, dan **OpenSSL**. ZIP berisi aplikasi, dependensi PHP, dan aset tampilan siap pakai. Anda dapat menjalankan demo tanpa memasang Composer atau Node.js dan tanpa menjalankan MySQL.
 
-1. Klik **Unduh demo Windows** di atas. Ekstrak seluruh ZIP ke folder baru yang bisa ditulis, misalnya `C:\UjiStroke`.
+1. Klik **Unduh demo** di atas. Ekstrak seluruh ZIP ke folder baru yang bisa ditulis, misalnya `C:\UjiStroke`.
 2. Buka folder hasil ekstraksi dan klik dua kali **`Mulai Uji.cmd`**. Pada peluncuran pertama, aplikasi menyiapkan database SQLite, 12 gejala, satu aturan simulasi, dan dua akun. Biarkan jendela tersebut terbuka.
 3. Setelah server siap, buka **[halaman masuk demo](http://127.0.0.1:8017/login)** di browser **pada laptop yang menjalankan demo**. Salin email dan kata sandi dari jendela aplikasi.
 4. Mulai dengan **Pengguna Uji** untuk membuat konsultasi. Setelah selesai, pilih **Keluar** dan masuk sebagai **Admin Uji** untuk memeriksa konsultasi yang sama.
