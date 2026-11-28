@@ -2,11 +2,11 @@
 
 Aplikasi web skripsi ini memperlihatkan bagaimana sistem pakar menelusuri jawaban pengguna tentang 12 gejala menggunakan *Forward Chaining*, lalu menghitung tingkat dukungan aturan dengan *Certainty Factor* (CF). Pengguna dapat melihat alasan di balik hasil dan membuka kembali riwayat konsultasinya. Admin dapat memeriksa konsultasi serta mengelola gejala, kesimpulan, aturan, dan bobotnya.
 
-**[Unduh demo Windows (ZIP)](https://raw.githubusercontent.com/RizkiWSaputra/sistem-pakar-stroke/main/docs/demo/Paket-Demo-Stroke-v1.0.zip)** · **[Lihat video demo dengan teks penjelas (MP4)](docs/demo/demo-sistem-pakar-stroke.mp4)** · [Unduh video](https://raw.githubusercontent.com/RizkiWSaputra/sistem-pakar-stroke/main/docs/demo/demo-sistem-pakar-stroke.mp4)
+**[Unduh demo(ZIP)](https://raw.githubusercontent.com/RizkiWSaputra/sistem-pakar-stroke/main/docs/demo/Paket-Demo-Stroke-v1.0.zip)** · **[Lihat video demo dengan teks penjelas (MP4)](docs/demo/demo-sistem-pakar-stroke.mp4)** · [Unduh video](https://raw.githubusercontent.com/RizkiWSaputra/sistem-pakar-stroke/main/docs/demo/demo-sistem-pakar-stroke.mp4)
 
 ![Dashboard pengguna dengan akses ke konsultasi dan riwayat](docs/demo/dashboard-pengguna.png)
 
-## Menjalankan demo di Windows
+## Menjalankan demo
 
 Siapkan Windows dengan **PHP CLI 8.2 atau lebih baru** dan ekstensi Laravel yang biasa tersedia di Laragon, termasuk **PDO SQLite**, **mbstring**, dan **OpenSSL**. ZIP berisi aplikasi, dependensi PHP, dan aset tampilan siap pakai. Anda dapat menjalankan demo tanpa memasang Composer atau Node.js dan tanpa menjalankan MySQL.
 
