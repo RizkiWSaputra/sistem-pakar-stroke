@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
 
 $root = __DIR__;
-$database = $root . '/database/demo-dosen.sqlite';
+$database = $root . '/database/demo.sqlite';
 $private = $root . '/storage/app/private';
 if (PHP_SAPI !== 'cli' || !is_file($root . '/vendor/autoload.php') || !is_dir($private)) {
     fwrite(STDERR, "Jalankan Mulai Uji.cmd dari folder paket demo yang sudah diekstrak.\n");
